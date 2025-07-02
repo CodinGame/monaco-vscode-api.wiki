@@ -303,7 +303,7 @@ bun create vite my-monaco-api-editor
 cd my-monaco-api-editor
 bun install
 
-bun add vscode@npm:@codingame/monaco-vscode-api
+bun add @codingame/monaco-vscode-api
 bun add monaco-editor@npm:@codingame/monaco-vscode-editor-api
 bun add -D @types/vscode
 ```
@@ -455,7 +455,7 @@ E.g. to support highlighting, now we need to add the following services:
 And import the corresponding language and theme extensions (see below).
 
 
-Adding services is simple, install the corresponding package from the [list](https://github.com/CodinGame/monaco-vscode-api?tab=readme-ov-file#monaco-standalone-services) and pass the  `...get*ServiceOverride()` into `initialize` function from `vscode/services` before creating editors.
+Adding services is simple, install the corresponding package from the [list](https://github.com/CodinGame/monaco-vscode-api?tab=readme-ov-file#monaco-standalone-services) and pass the  `...get*ServiceOverride()` into `initialize` function from `@codingame/monaco-vscode-api/services` before creating editors.
 Let's try this.
 
 Installing packages for services and extensions:
