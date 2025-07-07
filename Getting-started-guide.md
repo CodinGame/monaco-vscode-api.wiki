@@ -476,7 +476,7 @@ import './style.css'
 import * as monaco from 'monaco-editor';
 
 // importing installed services
-import { initialize } from 'vscode/services'
+import { initialize } from '@codingame/monaco-vscode-api'
 import getLanguagesServiceOverride from "@codingame/monaco-vscode-languages-service-override";
 import getThemeServiceOverride from "@codingame/monaco-vscode-theme-service-override";
 import getTextMateServiceOverride from "@codingame/monaco-vscode-textmate-service-override";
@@ -550,7 +550,7 @@ import "@codingame/monaco-vscode-theme-defaults-default-extension";
 
 import './style.css'
 import * as monaco from 'monaco-editor';
-import { initialize } from 'vscode/services'
+import { initialize } from '@codingame/monaco-vscode-api'
 
  
 import getLanguagesServiceOverride from "@codingame/monaco-vscode-languages-service-override";
@@ -669,7 +669,7 @@ import "@codingame/monaco-vscode-theme-defaults-default-extension";
 
 import './style.css'
 import * as monaco from 'monaco-editor';
-import { initialize } from 'vscode/services'
+import { initialize } from '@codingame/monaco-vscode-api'
 
 // we need to import this so monaco-languageclient can use vscode-api
 import "vscode/localExtensionHost";
