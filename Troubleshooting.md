@@ -4,7 +4,7 @@ Many packages are published with the same version, and almost all of them depend
 
 It is VERY important that only a single version of ALL the packages is installed, otherwise weird things can happen.
 
-You can check that `npm list vscode` only lists a single version.
+You can check that `npm list @codingame/monaco-vscode-api` only lists a single version.
 
 ## If you use Webpack
 
