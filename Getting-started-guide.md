@@ -726,7 +726,7 @@ And here we go:
 
 <!-- TOC --><a name="where-to-go-next"></a>
 ## Where to go next
-- You can reduce the amount of boilerplate (e.g. adding services for basic functionality like themes, highlighting, etc.) by using [`monaco-editor-wrapper`](https://www.npmjs.com/package/monaco-editor-wrapper)
+- You can reduce the amount of boilerplate (e.g. adding services for basic functionality like themes, highlighting, etc.) by using [`monaco-languageclient`](https://www.npmjs.com/package/monaco-languageclient)
 - You can dive deeper into the concept of [models](https://www.npmjs.com/package/monaco-editor-wrapper) to better control LSP features between files in your project
 - You can try to set up some nodejs-based language server like pyright or basedpyright. 
 - Look at the [examples](https://github.com/TypeFox/monaco-languageclient/tree/main?tab=readme-ov-file#examples-overview) in `monaco-languageclient` to learn more.
