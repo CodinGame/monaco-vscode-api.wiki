@@ -305,6 +305,7 @@ bun install
 
 bun add @codingame/monaco-vscode-api
 bun add monaco-editor@npm:@codingame/monaco-vscode-editor-api
+bun add vscode@npm:@codingame/monaco-vscode-extension-api
 bun add -D @types/vscode
 ```
 These package names may look weird because they use aliases to be used as enhanced drop-in replacements for `vscode` and `monaco-editor` packages. They change their functionality to allow the usage of VSCode services and extensions in Monaco but provide the same interface as the original packages.
